@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "team-web-standards",
+  "version": "1.0.0",
+  "description": "Team web application standards for GitHub Copilot: a fixed stack profile, a starter template, an enterprise UI design system, deterministic hooks, and a 12-item conformance check that work with Spec Kit",
+  "author": {
+    "name": "AI SW Factory MSFT KO Workshop",
+    "url": "https://github.com/daeungo1/msft-ghcp-dev-workshop"
+  },
+  "homepage": "https://github.com/daeungo1/msft-ghcp-dev-workshop",
+  "repository": "https://github.com/daeungo1/msft-ghcp-dev-workshop",
+  "license": "MIT",
+  "keywords": [
+    "team-standards",
+    "spec-kit",
+    "starter-template",
+    "design-system",
+    "guardrails",
+    "conformance",
+    "workshop"
+  ]
+}

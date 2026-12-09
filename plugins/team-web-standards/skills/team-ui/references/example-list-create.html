@@ -1,0 +1,91 @@
+<!doctype html>
+<!-- team-ui 예시: 목록 + 등록 화면. Markup과 class 사용법의 기준입니다. Browser로 열어 볼 수 있습니다. -->
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Notice</title>
+  <link rel="stylesheet" href="../assets/tokens.css">
+  <link rel="stylesheet" href="../assets/base.css">
+  <link rel="stylesheet" href="../assets/components.css">
+</head>
+<body>
+  <div class="team-shell">
+    <header class="team-header">
+      <div class="team-header__inner">
+        <a class="team-brand" href="/">Team Notice</a>
+        <div class="team-header__meta"><span class="team-chip">local</span></div>
+      </div>
+    </header>
+
+    <main class="team-main">
+      <div class="team-content">
+        <div class="team-page-heading">
+          <p class="team-eyebrow">Notice board</p>
+          <h1>팀 공지</h1>
+          <p>팀 구성원 누구나 공지를 올리고 최신순으로 함께 봅니다.</p>
+        </div>
+
+        <section class="team-section" aria-labelledby="create-title">
+          <h2 id="create-title">공지 등록</h2>
+          <form class="team-form" novalidate>
+            <div class="team-banner team-banner--danger" role="alert" data-state="error">
+              <strong>제목은 1~60자로 입력하세요</strong>
+              <span class="team-banner__code">VALIDATION_ERROR</span>
+            </div>
+            <div class="team-field">
+              <label class="team-field__label" for="title">제목 <span class="team-field__count">0 / 60</span></label>
+              <input class="team-input" id="title" name="title" maxlength="60" required aria-invalid="true" aria-describedby="title-error">
+              <span class="team-field__error" id="title-error">제목을 입력하세요</span>
+            </div>
+            <div class="team-field">
+              <label class="team-field__label" for="body">본문 <span class="team-field__count">24 / 500</span></label>
+              <textarea class="team-input" id="body" name="body" maxlength="500" required aria-describedby="body-hint">이번 주 금요일 코드 리뷰는 14시에 시작합니다.</textarea>
+              <span class="team-field__hint" id="body-hint">줄바꿈은 그대로 표시됩니다.</span>
+            </div>
+            <div class="team-form__actions">
+              <button class="team-button team-button--primary" type="submit">공지 등록</button>
+              <button class="team-button team-button--text" type="reset">지우기</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="team-section" aria-labelledby="list-title">
+          <div class="team-section__head">
+            <h2 id="list-title">최근 공지</h2>
+            <span class="team-chip"><span class="team-num">2</span>&nbsp;건</span>
+          </div>
+          <ul class="team-list">
+            <li class="team-list__item" data-new="true">
+              <span class="team-list__title">12월 워크숍 장소 안내</span>
+              <span class="team-list__body">12월 21일 워크숍은 본사 7층 교육장에서 진행합니다.</span>
+              <time class="team-list__meta" datetime="2026-12-09T14:02">2026-12-09 14:02</time>
+            </li>
+            <li class="team-list__item">
+              <span class="team-list__title">코드 리뷰 규칙 변경</span>
+              <span class="team-list__body">PR 하나에 승인자 두 명이 필요합니다.</span>
+              <time class="team-list__meta" datetime="2026-12-08T09:30">2026-12-08 09:30</time>
+            </li>
+          </ul>
+
+          <!-- 같은 자리에 놓이는 나머지 두 상태 -->
+          <div class="team-skeleton" data-state="loading" aria-busy="true" aria-label="공지를 불러오는 중">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="team-state" data-state="empty">
+            <strong>아직 공지가 없습니다</strong>
+            <span>위의 양식으로 첫 공지를 등록하세요.</span>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="team-footer">
+      <div class="team-footer__inner">
+        <span>team-web-standards 1.0.0</span>
+        <span>Team Check 12/12</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,128 @@
+/* team-web-standards tokens 1.0.0 — 수정하지 말고 team-ui skill의 asset을 복사합니다.
+   색상 값은 이 파일에만 둡니다. 다른 파일은 var(--...)만 씁니다. */
+:root {
+  color-scheme: light;
+
+  /* 1. Primitive: 중립 회색과 accent 하나 */
+  --grey-0: #ffffff;
+  --grey-50: #f6f6f5;
+  --grey-100: #ececea;
+  --grey-200: #e2e2df;
+  --grey-300: #c9c9c6;
+  --grey-500: #6b6b6b;
+  --grey-900: #1d1d1f;
+  --accent-600: #0a776b;
+  --accent-50: #e9f4f2;
+
+  /* 2. Semantic: component는 이 이름만 씁니다 */
+  --color-bg: var(--grey-0);
+  --color-surface: var(--grey-0);
+  --color-soft: var(--grey-50);
+  --color-text: var(--grey-900);
+  --color-text-muted: var(--grey-500);
+  --color-border: var(--grey-200);
+  --color-border-strong: var(--grey-300);
+  --color-accent: var(--accent-600);
+  --color-accent-soft: var(--accent-50);
+  --color-on-accent: #ffffff;
+
+  /* Status: accent와 분리. 항상 글자와 함께 씁니다 */
+  --color-success: #2f6f2c;
+  --color-success-soft: #edf5ec;
+  --color-warning: #8a6200;
+  --color-warning-soft: #fbf3df;
+  --color-danger: #b3261e;
+  --color-danger-soft: #fbeceb;
+  --color-info: #1f5aa6;
+  --color-info-soft: #edf2f9;
+
+  /* Type */
+  --font-body: "Segoe UI Variable Text", "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "Cascadia Code", "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+  --leading-tight: 1.3;
+  --leading-body: 1.65;
+  --tracking-eyebrow: 0.12em;
+
+  /* Space: 4px 단위 */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+
+  /* Shape */
+  --radius-sm: 0.35rem;
+  --radius-md: 0.5rem;
+  --radius-pill: 999px;
+  --border-hairline: 1px solid var(--color-border);
+  --shadow-raised: 0 0.6rem 1.6rem -1rem rgb(0 0 0 / 0.35);
+  --focus-ring: 2px solid var(--color-accent);
+
+  /* Size */
+  --control-height: 2.5rem;
+  --content-width: 46rem;
+  --page-width: 72rem;
+
+  /* Motion */
+  --duration-fast: 160ms;
+  --duration-enter: 420ms;
+  --ease-standard: ease;
+  --ease-enter: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --grey-0: #161616;
+    --grey-50: #212121;
+    --grey-100: #262626;
+    --grey-200: #2d2d2d;
+    --grey-300: #484848;
+    --grey-500: #a3a3a3;
+    --grey-900: #ececec;
+    --accent-600: #5fcfc0;
+    --accent-50: #16302d;
+    --color-surface: #1c1c1c;
+    --color-on-accent: #10201e;
+    --color-success: #8cc68a;
+    --color-success-soft: #1a2a19;
+    --color-warning: #e0b35c;
+    --color-warning-soft: #2e2613;
+    --color-danger: #f28b82;
+    --color-danger-soft: #331b19;
+    --color-info: #8ab4f8;
+    --color-info-soft: #1a2433;
+    --shadow-raised: 0 0.6rem 1.6rem -1rem rgb(0 0 0 / 0.7);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --grey-0: #161616;
+  --grey-50: #212121;
+  --grey-100: #262626;
+  --grey-200: #2d2d2d;
+  --grey-300: #484848;
+  --grey-500: #a3a3a3;
+  --grey-900: #ececec;
+  --accent-600: #5fcfc0;
+  --accent-50: #16302d;
+  --color-surface: #1c1c1c;
+  --color-on-accent: #10201e;
+  --color-success: #8cc68a;
+  --color-success-soft: #1a2a19;
+  --color-warning: #e0b35c;
+  --color-warning-soft: #2e2613;
+  --color-danger: #f28b82;
+  --color-danger-soft: #331b19;
+  --color-info: #8ab4f8;
+  --color-info-soft: #1a2433;
+  --shadow-raised: 0 0.6rem 1.6rem -1rem rgb(0 0 0 / 0.7);
+}

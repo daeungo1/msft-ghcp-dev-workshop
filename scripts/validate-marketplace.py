@@ -324,8 +324,9 @@ def validate_skills(plugin_root: Path, errors: list[str]) -> int:
         if frontmatter.get("name") != directory.name:
             errors.append(f"{skill}: name must match skill directory")
         description = frontmatter.get("description", "")
-        if not description.startswith("Use when:"):
-            errors.append(f"{skill}: description must start with 'Use when:'")
+        # awesome-copilot 형식(무엇을 하는지 + Use when ...)도 허용합니다.
+        if "Use when" not in description:
+            errors.append(f"{skill}: description must say when to use the skill ('Use when ...')")
     if count == 0:
         errors.append(f"{skills_root}: at least one skill is required")
     return count

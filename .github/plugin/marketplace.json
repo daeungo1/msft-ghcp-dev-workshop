@@ -16,6 +16,13 @@
       "version": "2.1.0",
       "source": "./plugins/ai-sw-factory-msft-ko",
       "category": "Developer Tools"
+    },
+    {
+      "name": "team-web-standards",
+      "description": "Team web application standards for GitHub Copilot: fixed stack profile, starter template, enterprise UI design system, deterministic hooks, and a 12-item conformance check that work with Spec Kit",
+      "version": "1.0.0",
+      "source": "./plugins/team-web-standards",
+      "category": "Developer Tools"
     }
   ]
 }
