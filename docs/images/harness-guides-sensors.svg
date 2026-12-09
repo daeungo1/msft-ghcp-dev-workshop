@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-labelledby="hg-t hg-d" font-family="'Segoe UI','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<title id="hg-t">Guide와 Sensor, 그리고 사람의 조정</title>
+<desc id="hg-d">Guide는 agent가 행동하기 전에 방향을 주고 Sensor는 행동 뒤에 결과를 확인해 위반 이유를 되돌려 준다. 사람은 반복되는 문제를 보고 Guide와 Sensor를 고친다.</desc>
+<defs><marker id="G-x" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" style="fill:var(--accent,#3046a8)"/></marker><marker id="G-i" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" style="fill:var(--ink,#13232b)"/></marker><marker id="G-b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" style="fill:var(--b,#0a776b)"/></marker><marker id="G-m" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" style="fill:var(--muted,#586a73)"/></marker></defs>
+<rect x="0.75" y="0.75" width="958.5" height="458.5" rx="12" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1.5"/>
+<rect x="24" y="24" width="284" height="306" rx="12" style="fill:var(--accent-soft,#e4e8f8);stroke:var(--accent,#3046a8);stroke-width:1.5"/>
+<text x="44" y="54" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0.8" style="fill:var(--accent,#3046a8)">GUIDE</text>
+<text x="104" y="54" font-size="14" font-weight="600" text-anchor="start" style="fill:var(--ink,#13232b)">행동 전에 방향을 준다</text>
+<rect x="44" y="72" width="244" height="38" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/>
+<text x="58" y="96" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--ink,#13232b)">Team Profile (session 시작 때 주입)</text>
+<rect x="44" y="120" width="244" height="38" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/>
+<text x="58" y="144" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--ink,#13232b)">Skill의 절차와 금지 사항</text>
+<rect x="44" y="168" width="244" height="38" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/>
+<text x="58" y="192" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--ink,#13232b)">경로별 instructions</text>
+<rect x="44" y="216" width="244" height="38" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/>
+<text x="58" y="240" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--ink,#13232b)">Starter template · tokens.css</text>
+<rect x="44" y="264" width="244" height="38" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/>
+<text x="58" y="288" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--ink,#13232b)">Spec Kit의 spec · plan · tasks</text>
+<rect x="390" y="110" width="180" height="134" rx="12" style="fill:var(--surface,#ffffff);stroke:var(--ink,#13232b);stroke-width:1.5"/>
+<text x="480" y="158" font-size="16" font-weight="700" text-anchor="middle" style="fill:var(--ink,#13232b)">Coding agent</text>
+<text x="480" y="182" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--muted,#586a73)">Model + Inner harness</text>
+<text x="480" y="214" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--muted,#586a73)">계획하고 code를 쓴다</text>
+<rect x="652" y="24" width="284" height="306" rx="12" style="fill:var(--b-soft,#d7f0ec);stroke:var(--b,#0a776b);stroke-width:1.5"/>
+<text x="672" y="54" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0.8" style="fill:var(--b,#0a776b)">SENSOR</text>
+<text x="742" y="54" font-size="14" font-weight="600" text-anchor="start" style="fill:var(--ink,#13232b)">행동 뒤에 확인한다</text>
+<rect x="672" y="72" width="244" height="50" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/>
+<text x="686" y="92" font-size="11" font-weight="700" text-anchor="start" style="fill:var(--b,#0a776b)">편집 직후</text>
+<text x="686" y="111" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--ink,#13232b)">Hook: 위험 명령, 색상 값, fetch</text>
+<rect x="672" y="132" width="244" height="50" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/>
+<text x="686" y="152" font-size="11" font-weight="700" text-anchor="start" style="fill:var(--b,#0a776b)">완료 전</text>
+<text x="686" y="171" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--ink,#13232b)">Team Check 12항목 · test</text>
+<rect x="672" y="192" width="244" height="50" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/>
+<text x="686" y="212" font-size="11" font-weight="700" text-anchor="start" style="fill:var(--b,#0a776b)">완료 전</text>
+<text x="686" y="231" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--ink,#13232b)">Team Reviewer agent</text>
+<rect x="672" y="252" width="244" height="50" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/>
+<text x="686" y="272" font-size="11" font-weight="700" text-anchor="start" style="fill:var(--b,#0a776b)">통합 후</text>
+<text x="686" y="291" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--ink,#13232b)">CI에서 같은 check 실행</text>
+<line x1="308" y1="150" x2="386" y2="150" marker-end="url(#G-x)" style="stroke:var(--accent,#3046a8);stroke-width:2"/>
+<text x="347" y="140" font-size="11" font-weight="400" text-anchor="middle" style="fill:var(--accent,#3046a8)">feedforward</text>
+<line x1="570" y1="150" x2="648" y2="150" marker-end="url(#G-i)" style="stroke:var(--ink,#13232b);stroke-width:2"/>
+<text x="609" y="140" font-size="11" font-weight="400" text-anchor="middle" style="fill:var(--ink,#13232b)">결과</text>
+<line x1="652" y1="206" x2="574" y2="206" marker-end="url(#G-b)" style="stroke:var(--b,#0a776b);stroke-width:2"/>
+<text x="613" y="226" font-size="11" font-weight="400" text-anchor="middle" style="fill:var(--b,#0a776b)">feedback</text>
+<text x="480" y="270" font-size="12" font-weight="400" text-anchor="middle" style="fill:var(--b,#0a776b)">위반 이유를 받아 스스로 고친다</text>
+<rect x="24" y="372" width="912" height="64" rx="10" style="fill:var(--bg,#f3f6f7);stroke:var(--line,#d4dde1);stroke-width:1.5;stroke-dasharray:6 5"/>
+<text x="44" y="400" font-size="14" font-weight="700" text-anchor="start" style="fill:var(--ink,#13232b)">사람</text>
+<text x="88" y="400" font-size="14" font-weight="400" text-anchor="start" style="fill:var(--ink,#13232b)">같은 문제가 반복되면 code가 아니라 Harness를 고친다</text>
+<text x="44" y="422" font-size="12" font-weight="400" text-anchor="start" style="fill:var(--muted,#586a73)">Profile 한 줄 추가, check 항목 추가, hook 규칙 추가. 고친 뒤 plugin version을 올려 전원에게 배포</text>
+<line x1="166" y1="372" x2="166" y2="334" marker-end="url(#G-m)" style="stroke:var(--muted,#586a73);stroke-width:2;stroke-dasharray:5 4"/>
+<line x1="794" y1="372" x2="794" y2="334" marker-end="url(#G-m)" style="stroke:var(--muted,#586a73);stroke-width:2;stroke-dasharray:5 4"/>
+<text x="178" y="358" font-size="11" font-weight="400" text-anchor="start" style="fill:var(--muted,#586a73)">Guide 개선</text>
+<text x="806" y="358" font-size="11" font-weight="400" text-anchor="start" style="fill:var(--muted,#586a73)">Sensor 개선</text>
+</svg>

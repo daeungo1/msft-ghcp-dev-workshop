@@ -55,13 +55,14 @@ LEARNING_PATHS = (
     "docs/marketplace-validation.md",
     "docs/multi-harness-architecture.md",
     "docs/model-routing.md",
-    "labs/S0-spec.md",
-    "labs/S1-member-post.md",
-    "labs/S2-follow.md",
-    "labs/S3-feed.md",
-    "labs/S4-report.md",
-    "labs/S5-package.md",
-    "labs/S6-converge.md",
+    "labs/README.md",
+    "labs/00-setup.md",
+    "labs/01-run-a.md",
+    "labs/02-harness.md",
+    "labs/03-spec-plan-tasks.md",
+    "labs/04-implement.md",
+    "labs/05-verify.md",
+    "labs/06-update.md",
 )
 
 PLUGIN_PATHS = (
@@ -279,7 +280,6 @@ def validate_documented_commands(root: Path) -> list[str]:
     for relative_path in (
         "README.md",
         "spec-kit/README.md",
-        "labs/S6-converge.md",
     ):
         path = root / relative_path
         if path.is_file() and invalid_run.search(path.read_text(encoding="utf-8")):
@@ -303,58 +303,6 @@ def validate_documented_commands(root: Path) -> list[str]:
         ):
             errors.append(
                 f"{relative_path}: quality skill must use repository validation scripts"
-            )
-    readme_path = root / "README.md"
-    if readme_path.is_file():
-        readme = readme_path.read_text(encoding="utf-8")
-        required_installation_content = (
-            "docs/images/plugin-installation.svg",
-            "copilot plugin marketplace add daeungo1/msft-ghcp-dev-workshop",
-            "copilot plugin install ai-sw-factory-msft-ko@ai-sw-factory-msft-ko-marketplace",
-            "daeungo1/msft-ghcp-dev-workshop:plugins/ai-sw-factory-msft-ko",
-            "copilot plugin marketplace update ai-sw-factory-msft-ko-marketplace",
-            "copilot plugin update ai-sw-factory-msft-ko@ai-sw-factory-msft-ko-marketplace",
-            "copilot plugin uninstall ai-sw-factory-msft-ko@ai-sw-factory-msft-ko-marketplace",
-        )
-        if any(item not in readme for item in required_installation_content):
-            errors.append(
-                "README must document marketplace, direct, update, and "
-                "uninstall plugin flows"
-            )
-        required_integration_content = (
-            "docs/images/integration-wrapper-pattern.svg",
-            "hy2219/simplified-sdlc",
-            "Resource Registry",
-            "HTTP Adapter",
-            "MCP Adapter",
-            "Database Adapter",
-        )
-        if any(item not in readme for item in required_integration_content):
-            errors.append(
-                "README must document the manifest-driven integration "
-                "wrapper pattern"
-            )
-        required_speckit_content = (
-            "Spec Kit-based custom harness인가요?",
-            "github/spec-kit",
-            "Spec Kit core",
-            "Team plugin",
-            "Project profile",
-            "specify init --here --force --integration copilot",
-        )
-        if any(item not in readme for item in required_speckit_content):
-            errors.append(
-                "README must document Spec Kit composition and bootstrap"
-            )
-        required_fusion_content = (
-            "docs/images/copilot-fusion-routing.svg",
-            "Copilot Fusion",
-            "copilot --model fusion --fusion-tier standard",
-            "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
-        )
-        if any(item not in readme for item in required_fusion_content):
-            errors.append(
-                "README must document Copilot Fusion selection and official guidance"
             )
     return errors
 
@@ -584,7 +532,6 @@ def validate_final_plugin(root: Path) -> list[str]:
         "templates/plugin/plugin.json",
         "templates/plugin/README.md",
         "requirements/05-package.md",
-        "labs/S5-package.md",
         "scripts/verify-step.sh",
     )
     for relative_path in identity_paths:

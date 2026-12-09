@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 428" width="960" height="428" role="img" aria-labelledby="hl-t hl-d" font-family="'Segoe UI','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<title id="hl-t">Harness의 세 겹과 Run A, Run B</title>
+<desc id="hl-d">가운데 model, 그 바깥에 제품에 내장된 inner harness, 가장 바깥에 팀이 만드는 outer harness가 있다. Run A는 비싼 model과 inner harness까지, Run B는 경제적인 model에 outer harness까지 포함한다.</desc>
+<defs><marker id="L-a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" style="fill:var(--a,#b85c08)"/></marker><marker id="L-b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" style="fill:var(--b,#0a776b)"/></marker></defs>
+<rect x="0.75" y="0.75" width="958.5" height="426.5" rx="12" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1.5"/>
+<rect x="24" y="24" width="600" height="372" rx="14" style="fill:var(--b-soft,#d7f0ec);stroke:var(--b,#0a776b);stroke-width:1.5"/>
+<text x="44" y="54" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0.8" style="fill:var(--b,#0a776b)">OUTER HARNESS</text>
+<text x="182" y="54" font-size="14" font-weight="600" text-anchor="start" style="fill:var(--ink,#13232b)">우리 팀이 만든다</text>
+<rect x="44" y="68" width="126" height="30" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/><text x="107.0" y="87.68" font-size="13" font-weight="500" text-anchor="middle" style="fill:var(--ink,#13232b)">Spec Kit 절차</text>
+<rect x="180" y="68" width="122" height="30" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/><text x="241.0" y="87.68" font-size="13" font-weight="500" text-anchor="middle" style="fill:var(--ink,#13232b)">Team Plugin</text>
+<rect x="312" y="68" width="122" height="30" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/><text x="373.0" y="87.68" font-size="13" font-weight="500" text-anchor="middle" style="fill:var(--ink,#13232b)">Project spec</text>
+<rect x="444" y="68" width="60" height="30" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/><text x="474.0" y="87.68" font-size="13" font-weight="500" text-anchor="middle" style="fill:var(--ink,#13232b)">CI</text>
+<rect x="48" y="122" width="552" height="250" rx="12" style="fill:var(--accent-soft,#e4e8f8);stroke:var(--accent,#3046a8);stroke-width:1.5"/>
+<text x="68" y="152" font-size="13" font-weight="700" text-anchor="start" letter-spacing="0.8" style="fill:var(--accent,#3046a8)">INNER HARNESS</text>
+<text x="202" y="152" font-size="14" font-weight="600" text-anchor="start" style="fill:var(--ink,#13232b)">제품에 들어 있다</text>
+<rect x="68" y="166" width="110" height="30" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/><text x="123.0" y="185.68" font-size="13" font-weight="500" text-anchor="middle" style="fill:var(--ink,#13232b)">Agent loop</text>
+<rect x="188" y="166" width="132" height="30" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/><text x="254.0" y="185.68" font-size="13" font-weight="500" text-anchor="middle" style="fill:var(--ink,#13232b)">System prompt</text>
+<rect x="330" y="166" width="96" height="30" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/><text x="378.0" y="185.68" font-size="13" font-weight="500" text-anchor="middle" style="fill:var(--ink,#13232b)">내장 tool</text>
+<rect x="436" y="166" width="124" height="30" rx="6" style="fill:var(--surface,#ffffff);stroke:var(--line,#d4dde1);stroke-width:1"/><text x="498.0" y="185.68" font-size="13" font-weight="500" text-anchor="middle" style="fill:var(--ink,#13232b)">Context 관리</text>
+<text x="68" y="222" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--muted,#586a73)">GitHub Copilot · Claude Code · Codex</text>
+<rect x="72" y="244" width="504" height="104" rx="10" style="fill:var(--surface,#ffffff);stroke:var(--ink,#13232b);stroke-width:1.5"/>
+<text x="324" y="290" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1" style="fill:var(--ink,#13232b)">MODEL</text>
+<text x="324" y="314" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--muted,#586a73)">비싼 것도, 경제적인 것도 고를 수 있다</text>
+<rect x="680" y="60" width="256" height="132" rx="10" style="fill:var(--b-soft,#d7f0ec);stroke:var(--b,#0a776b);stroke-width:1.5"/>
+<text x="700" y="90" font-size="16" font-weight="700" text-anchor="start" style="fill:var(--b,#0a776b)">Run B</text>
+<text x="700" y="116" font-size="14" font-weight="600" text-anchor="start" style="fill:var(--ink,#13232b)">MAI Code 2 + Inner + Outer</text>
+<text x="700" y="142" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--muted,#586a73)">단가 1/4 model + 우리 팀 Harness</text>
+<text x="700" y="164" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--muted,#586a73)">목표: Team Check 12/12</text>
+<rect x="680" y="232" width="256" height="132" rx="10" style="fill:var(--a-soft,#fbead6);stroke:var(--a,#b85c08);stroke-width:1.5"/>
+<text x="700" y="262" font-size="16" font-weight="700" text-anchor="start" style="fill:var(--a,#b85c08)">Run A</text>
+<text x="700" y="288" font-size="14" font-weight="600" text-anchor="start" style="fill:var(--ink,#13232b)">GPT-6.1 Sol + Inner</text>
+<text x="700" y="314" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--muted,#586a73)">비싼 model, Harness 없음</text>
+<text x="700" y="336" font-size="13" font-weight="400" text-anchor="start" style="fill:var(--muted,#586a73)">우리 팀 방식을 모른다</text>
+<line x1="624" y1="126" x2="676" y2="126" marker-end="url(#L-b)" style="stroke:var(--b,#0a776b);stroke-width:2"/>
+<line x1="600" y1="298" x2="676" y2="298" marker-end="url(#L-a)" style="stroke:var(--a,#b85c08);stroke-width:2"/>
+<text x="650" y="116" font-size="11" font-weight="400" text-anchor="middle" style="fill:var(--b,#0a776b)">여기까지</text>
+<text x="640" y="288" font-size="11" font-weight="400" text-anchor="middle" style="fill:var(--a,#b85c08)">여기까지</text>
+<text x="480" y="412" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--muted,#586a73)">Inner harness는 같다. Run B는 더 싼 model을 고르고 바깥 층을 더한다.</text>
+</svg>

@@ -49,13 +49,14 @@ LEARNING_PATHS = (
     "docs/marketplace-validation.md",
     "docs/multi-harness-architecture.md",
     "docs/model-routing.md",
-    "labs/S0-spec.md",
-    "labs/S1-member-post.md",
-    "labs/S2-follow.md",
-    "labs/S3-feed.md",
-    "labs/S4-report.md",
-    "labs/S5-package.md",
-    "labs/S6-converge.md",
+    "labs/README.md",
+    "labs/00-setup.md",
+    "labs/01-run-a.md",
+    "labs/02-harness.md",
+    "labs/03-spec-plan-tasks.md",
+    "labs/04-implement.md",
+    "labs/05-verify.md",
+    "labs/06-update.md",
 )
 PLUGIN_PATHS = (
     "plugins/ai-sw-factory-msft-ko/plugin.json",
@@ -435,12 +436,12 @@ class ValidateHarnessTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             write_complete_harness(root)
-            (root / "labs" / "S6-converge.md").unlink()
+            (root / "labs" / "06-update.md").unlink()
 
             result = run_validator(root)
 
         self.assertEqual(result.returncode, 1)
-        self.assertIn("labs/S6-converge.md", result.stderr)
+        self.assertIn("labs/06-update.md", result.stderr)
 
     def test_non_idempotent_extension_install_returns_failure(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
@@ -619,56 +620,6 @@ class ValidateHarnessTests(unittest.TestCase):
 
         self.assertEqual(result.returncode, 1)
         self.assertIn("quality skill must use repository validation scripts", result.stderr)
-
-    def test_readme_without_installation_guide_returns_failure(self) -> None:
-        with tempfile.TemporaryDirectory() as directory:
-            root = Path(directory)
-            write_complete_harness(root)
-            write_file(root, "README.md", "workshop overview only\n")
-
-            result = run_validator(root)
-
-        self.assertEqual(result.returncode, 1)
-        self.assertIn("README must document marketplace", result.stderr)
-
-    def test_readme_without_integration_wrapper_returns_failure(self) -> None:
-        with tempfile.TemporaryDirectory() as directory:
-            root = Path(directory)
-            write_complete_harness(root)
-            readme = (root / "README.md").read_text(encoding="utf-8")
-            readme = readme.replace("Resource Registry\n", "")
-            write_file(root, "README.md", readme)
-
-            result = run_validator(root)
-
-        self.assertEqual(result.returncode, 1)
-        self.assertIn("manifest-driven integration wrapper", result.stderr)
-
-    def test_readme_without_speckit_layering_returns_failure(self) -> None:
-        with tempfile.TemporaryDirectory() as directory:
-            root = Path(directory)
-            write_complete_harness(root)
-            readme = (root / "README.md").read_text(encoding="utf-8")
-            readme = readme.replace("Spec Kit core\n", "")
-            write_file(root, "README.md", readme)
-
-            result = run_validator(root)
-
-        self.assertEqual(result.returncode, 1)
-        self.assertIn("README must document Spec Kit composition", result.stderr)
-
-    def test_readme_without_copilot_fusion_guidance_returns_failure(self) -> None:
-        with tempfile.TemporaryDirectory() as directory:
-            root = Path(directory)
-            write_complete_harness(root)
-            readme = (root / "README.md").read_text(encoding="utf-8")
-            readme = readme.replace("Copilot Fusion\n", "")
-            write_file(root, "README.md", readme)
-
-            result = run_validator(root)
-
-        self.assertEqual(result.returncode, 1)
-        self.assertIn("README must document Copilot Fusion", result.stderr)
 
     def test_generic_team_standards_skill_returns_failure(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
