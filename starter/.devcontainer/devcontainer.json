@@ -1,0 +1,63 @@
+// Team Harness HoL (60분) starter: Codespaces prebuild용 구성
+//
+// Prebuild가 만들어질 때 실행:   onCreateCommand, updateContentCommand
+// 참가자가 Codespace를 만든 뒤:  postCreateCommand
+// 느린 설치는 앞의 두 곳에만 둡니다. postCreateCommand는 prebuild에 포함되지 않습니다.
+//
+// 이 repo에는 Harness를 두지 않습니다. .github/copilot-instructions.md, AGENTS.md,
+// skills, agents, plugin source가 있으면 Run A(Harness 없음)가 성립하지 않습니다.
+{
+  "name": "Team Harness HoL (60min)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" },
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+
+  // Agent, Vite, FastAPI, test를 동시에 돌립니다. 2-core로 낮추려면 리허설에서 implement 시간을 먼저 재세요.
+  "hostRequirements": { "cpus": 4 },
+
+  "onCreateCommand": "bash .devcontainer/on-create.sh",
+  "updateContentCommand": "bash .devcontainer/update-content.sh",
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+
+  // uv tool install이 specify를 두는 위치
+  "remoteEnv": {
+    "PATH": "${containerEnv:PATH}:/home/vscode/.local/bin"
+  },
+
+  // Run B는 Team Profile에 따라 5173(frontend), 8000(API)을 씁니다.
+  // Run A는 어떤 port를 쓸지 알 수 없으므로 나머지 port는 알림만 띄웁니다.
+  "forwardPorts": [5173, 8000],
+  "portsAttributes": {
+    "5173": { "label": "frontend (Vite)", "onAutoForward": "openBrowser" },
+    "8000": { "label": "backend (FastAPI)", "onAutoForward": "silent" }
+  },
+  "otherPortsAttributes": { "onAutoForward": "notify" },
+
+  "customizations": {
+    "codespaces": {
+      // Codespace가 열리면 요구사항 파일이 먼저 보이도록
+      "openFiles": ["REQUIREMENT.md"]
+    },
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ],
+      "settings": {
+        "chat.plugins.enabled": true,
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "git.autofetch": false,
+        "workbench.startupEditor": "none"
+
+        // 리허설에서 현재 VS Code version 기준으로 이름과 값 형식을 확인한 뒤 추가할 항목
+        //  1) Agent tool 자동 승인: 일회용 Codespace에서만 켭니다. 승인 클릭이 60분을 깨뜨리는 가장 흔한 원인입니다.
+        //  2) chat.plugins.marketplaces: marketplace를 미리 등록해 두면 Lab 2에서 Install만 누르면 됩니다.
+        //     등록만으로는 plugin이 켜지지 않으므로 Run A에는 영향이 없습니다.
+      }
+    }
+  }
+}
